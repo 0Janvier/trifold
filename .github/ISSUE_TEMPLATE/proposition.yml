@@ -1,0 +1,27 @@
+name: Proposition
+description: Proposer une fonction ou une amélioration
+labels: ["proposition"]
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Besoin
+      description: La situation concrète où Trifold ne suffit pas aujourd'hui
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solution envisagée
+    validations:
+      required: true
+  - type: textarea
+    id: markdown
+    attributes:
+      label: Effet sur les fichiers Markdown
+      description: Ce que la proposition change dans les fichiers produits, exemple à l'appui. Les fichiers doivent rester lisibles sans Trifold.
+      render: markdown
+  - type: textarea
+    id: autres
+    attributes:
+      label: Autres pistes étudiées

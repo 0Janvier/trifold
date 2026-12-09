@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+app/target/
+dist/
+outils/bin/
+dist-release/
+.essai/
+.pytest_cache/
+progress.json

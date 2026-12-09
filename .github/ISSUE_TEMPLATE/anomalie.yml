@@ -1,0 +1,62 @@
+name: Anomalie
+description: Signaler un comportement incorrect
+labels: ["anomalie"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ne joignez jamais une page de notes réelle. Pour montrer un défaut de lecture, écrivez une page d'essai sans contenu personnel.
+  - type: input
+    id: version
+    attributes:
+      label: Version de Trifold
+      description: Résultat de `trifold version`
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Version de macOS
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source des pages
+      options:
+        - Scan
+        - Photo
+        - Sans objet
+    validations:
+      required: true
+  - type: dropdown
+    id: moteur
+    attributes:
+      label: Moteur de lecture
+      options:
+        - Vision et Apple Intelligence
+        - Vision seul
+        - Sans objet
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Étapes pour reproduire
+      description: Commande lancée ou geste fait dans l'app
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Résultat attendu
+    validations:
+      required: true
+  - type: textarea
+    id: obtenu
+    attributes:
+      label: Résultat obtenu
+      description: Message d'erreur ou extrait de `trifold etat`, sans contenu personnel
+      render: text
+    validations:
+      required: true
